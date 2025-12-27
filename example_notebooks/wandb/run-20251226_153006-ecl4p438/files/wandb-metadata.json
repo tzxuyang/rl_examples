@@ -1,0 +1,34 @@
+{
+  "os":  "Linux-6.8.0-90-generic-x86_64-with-glibc2.35",
+  "python":  "CPython 3.11.14",
+  "startedAt":  "2025-12-26T07:30:06.380626Z",
+  "program":  "<python with no main file>",
+  "email":  "yanxu@umich.edu",
+  "root":  "/home/yang/MyRepos/rl_repo/example_notebooks",
+  "host":  "yang",
+  "executable":  "/home/yang/miniconda3/envs/llm/bin/python",
+  "cpu_count":  16,
+  "cpu_count_logical":  32,
+  "gpu":  "NVIDIA RTX 5880 Ada Generation",
+  "gpu_count":  1,
+  "disk":  {
+    "/":  {
+      "total":  "2014574526464",
+      "used":  "1239822163968"
+    }
+  },
+  "memory":  {
+    "total":  "64892047360"
+  },
+  "gpu_nvidia":  [
+    {
+      "name":  "NVIDIA RTX 5880 Ada Generation",
+      "memoryTotal":  "51527024640",
+      "cudaCores":  14080,
+      "architecture":  "Ada",
+      "uuid":  "GPU-3f8bb89b-c5f3-d5ec-bfb1-d23274c838cf"
+    }
+  ],
+  "cudaVersion":  "12.4",
+  "writerId":  "2n7nlgyfgd5m0bo3unepdw1am2nxt1fj"
+}
